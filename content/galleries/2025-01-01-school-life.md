@@ -1,0 +1,25 @@
+---
+title: "School Life Gallery"
+date: "2025-01-01T00:00:00.000Z"
+description: "A collection of memorable moments from our school activities, showcasing the vibrant life at Vic View."
+photos:
+  - image: "/images/happy-school-pupils.jpeg"
+    caption: "Happy students enjoying their school day"
+  - image: "/images/a-good-picture-of-smart-upper-primary-pupils.jpeg"
+    caption: "Smart upper primary pupils"
+  - image: "/images/nursery-teachers-with-their-pupils.jpeg"
+    caption: "Nursery teachers with their pupils"
+  - image: "/images/a-picture-of-pupils-in-a-class-waving-to-the-camera.jpeg"
+    caption: "Students waving in their classroom"
+  - image: "/images/P1-graduates-seated-together-in-two-rows-with-2-teachers-on-the-side.jpeg"
+    caption: "P1 graduates with their teachers"
+  - image: "/images/a-picture-of-a-teacher-teaching-students-cooking-skills.jpeg"
+    caption: "Teacher teaching cooking skills"
+  - image: "/images/students-carrying-food-staffs-in-the-air-smiling-for-cooking.jpeg"
+    caption: "Students excited about cooking activities"
+videos:
+  - title: "Students Dancing"
+    video: "/videos/pupil-dancing.mp4"
+  - title: "Happy Students"
+    video: "/videos/9-second-video-of-students-happy.mp4"
+---

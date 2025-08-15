@@ -1,0 +1,181 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "announcements"
+    label: "Announcements"
+    folder: "content/announcements"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Message", name: "message", widget: "text"}
+      - {label: "Start Date", name: "startDate", widget: "datetime"}
+      - {label: "End Date", name: "endDate", widget: "datetime"}
+      - {label: "Priority", name: "priority", widget: "select", options: ["low", "medium", "high"], default: "medium"}
+      - {label: "Visible", name: "visible", widget: "boolean", default: true}
+
+  - name: "news"
+    label: "News & Blog"
+    folder: "content/news"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Author", name: "author", widget: "string"}
+      - {label: "Date", name: "date", widget: "datetime"}
+      - {label: "Cover Image", name: "coverImage", widget: "image"}
+      - {label: "Excerpt", name: "excerpt", widget: "text"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Tags", name: "tags", widget: "list", allow_add: true}
+
+  - name: "events"
+    label: "Events"
+    folder: "content/events"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Date", name: "date", widget: "datetime"}
+      - {label: "Time", name: "time", widget: "string"}
+      - {label: "Location", name: "location", widget: "string"}
+      - {label: "Summary", name: "summary", widget: "text"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Featured Image", name: "image", widget: "image", required: false}
+
+  - name: "galleries"
+    label: "Galleries"
+    folder: "content/galleries"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Date", name: "date", widget: "datetime"}
+      - {label: "Description", name: "description", widget: "text", required: false}
+      - label: "Photos"
+        name: "photos"
+        widget: "list"
+        fields:
+          - {label: "Image", name: "image", widget: "image"}
+          - {label: "Caption", name: "caption", widget: "string", required: false}
+      - label: "Videos"
+        name: "videos"
+        widget: "list"
+        required: false
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Video File", name: "video", widget: "file", required: false}
+          - {label: "YouTube ID", name: "youtubeId", widget: "string", required: false}
+
+  - name: "staff"
+    label: "Staff"
+    folder: "content/staff"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Role", name: "role", widget: "string"}
+      - {label: "Section", name: "section", widget: "select", options: ["Nursery", "Primary", "Administration"]}
+      - {label: "Bio", name: "bio", widget: "text"}
+      - {label: "Photo", name: "photo", widget: "image"}
+      - {label: "Email", name: "email", widget: "string", required: false}
+      - {label: "Phone", name: "phone", widget: "string", required: false}
+      - {label: "Order", name: "order", widget: "number", default: 1}
+
+  - name: "pages"
+    label: "Pages"
+    files:
+      - label: "About Page"
+        name: "about"
+        file: "content/pages/about.md"
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Mission", name: "mission", widget: "text"}
+          - {label: "Vision", name: "vision", widget: "text"}
+          - {label: "Motto", name: "motto", widget: "string"}
+          - {label: "Background", name: "background", widget: "markdown"}
+          - {label: "Awards", name: "awards", widget: "list", allow_add: true}
+
+      - label: "Academics Page"
+        name: "academics"
+        file: "content/pages/academics.md"
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Content", name: "body", widget: "markdown"}
+          - label: "Class Levels"
+            name: "classLevels"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+          - label: "Subjects"
+            name: "subjects"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+
+      - label: "Admissions Page"
+        name: "admissions"
+        file: "content/pages/admissions.md"
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Content", name: "body", widget: "markdown"}
+          - label: "Requirements"
+            name: "requirements"
+            widget: "list"
+            allow_add: true
+
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - label: "General Settings"
+        name: "general"
+        file: "content/settings/site.json"
+        fields:
+          - {label: "School Name", name: "schoolName", widget: "string"}
+          - {label: "Motto", name: "motto", widget: "string"}
+          - {label: "Phone", name: "phone", widget: "string"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "WhatsApp Number", name: "whatsapp", widget: "string"}
+          - {label: "Address", name: "address", widget: "text"}
+          - {label: "Founded Year", name: "foundedYear", widget: "number"}
+          - label: "Social Links"
+            name: "socialLinks"
+            widget: "object"
+            fields:
+              - {label: "Facebook", name: "facebook", widget: "string", required: false}
+              - {label: "Twitter", name: "twitter", widget: "string", required: false}
+              - {label: "Instagram", name: "instagram", widget: "string", required: false}
+          - label: "Term Dates"
+            name: "termDates"
+            widget: "list"
+            fields:
+              - {label: "Term", name: "term", widget: "string"}
+              - {label: "Start Date", name: "startDate", widget: "date"}
+              - {label: "End Date", name: "endDate", widget: "date"}
+          - label: "Fees Structure"
+            name: "feesStructure"
+            widget: "list"
+            fields:
+              - {label: "Class", name: "class", widget: "string"}
+              - {label: "Termly Fee (UGX)", name: "termlyFee", widget: "number"}
+              - {label: "Annual Fee (UGX)", name: "annualFee", widget: "number"}
+
+  - name: "hero"
+    label: "Hero Slides"
+    folder: "content/hero"
+    create: true
+    slug: "slide-{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Subtitle", name: "subtitle", widget: "text"}
+      - {label: "Background Image", name: "image", widget: "image"}
+      - {label: "CTA Label", name: "ctaLabel", widget: "string"}
+      - {label: "CTA Link", name: "ctaHref", widget: "string"}
+      - {label: "Order", name: "order", widget: "number", default: 1}
+      - {label: "Active", name: "active", widget: "boolean", default: true}

@@ -1,0 +1,83 @@
+{
+  "schoolName": "Vic View Nursery & Primary School Mpumudde",
+  "motto": "A cock was once an egg",
+  "phone": "+256 123 456 789",
+  "email": "info@vicview.ac.ug",
+  "whatsapp": "256123456789",
+  "address": "Uganda, Jinja, Jinja South West, Kimaka, Rubaga, Commercial Village",
+  "foundedYear": 1995,
+  "socialLinks": {
+    "facebook": "https://facebook.com/vicviewschool",
+    "twitter": "https://twitter.com/vicviewschool",
+    "instagram": "https://instagram.com/vicviewschool"
+  },
+  "termDates": [
+    {
+      "term": "Term I",
+      "startDate": "2025-02-03",
+      "endDate": "2025-05-09"
+    },
+    {
+      "term": "Term II",
+      "startDate": "2025-05-26",
+      "endDate": "2025-08-22"
+    },
+    {
+      "term": "Term III",
+      "startDate": "2025-09-08",
+      "endDate": "2025-12-05"
+    }
+  ],
+  "feesStructure": [
+    {
+      "class": "Baby Class",
+      "termlyFee": 150000,
+      "annualFee": 450000
+    },
+    {
+      "class": "Middle Class",
+      "termlyFee": 180000,
+      "annualFee": 540000
+    },
+    {
+      "class": "Top Class",
+      "termlyFee": 200000,
+      "annualFee": 600000
+    },
+    {
+      "class": "Primary 1",
+      "termlyFee": 220000,
+      "annualFee": 660000
+    },
+    {
+      "class": "Primary 2",
+      "termlyFee": 240000,
+      "annualFee": 720000
+    },
+    {
+      "class": "Primary 3",
+      "termlyFee": 260000,
+      "annualFee": 780000
+    },
+    {
+      "class": "Primary 4",
+      "termlyFee": 280000,
+      "annualFee": 840000
+    },
+    {
+      "class": "Primary 5",
+      "termlyFee": 300000,
+      "annualFee": 900000
+    },
+    {
+      "class": "Primary 6",
+      "termlyFee": 320000,
+      "annualFee": 960000
+    },
+    {
+      "class": "Primary 7",
+      "termlyFee": 350000,
+      "annualFee": 1050000
+    }
+  ]
+}
